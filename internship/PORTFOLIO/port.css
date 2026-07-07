@@ -1,0 +1,45 @@
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:Arial,sans-serif;
+}
+
+.hero{
+height:100vh;
+background:linear-gradient(to right,#141e30,#243b55);
+display:flex;
+justify-content:center;
+align-items:center;
+color:white;
+text-align:center;
+}
+
+.hero h1{
+font-size:55px;
+}
+
+.hero p{
+font-size:20px;
+margin:20px 0;
+}
+
+.card{
+transition:.4s;
+cursor:pointer;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 10px 20px rgba(0,0,0,.4);
+}
+
+.project img{
+height:220px;
+object-fit:cover;
+}
+
+footer{
+margin-top:20px;
+}

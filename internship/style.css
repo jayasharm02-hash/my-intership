@@ -1,0 +1,28 @@
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:Arial, sans-serif;
+}
+
+.hero{
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+background:linear-gradient(135deg,#4e54c8,#8f94fb);
+color:white;
+text-align:center;
+}
+
+.card{
+transition:.4s;
+margin-bottom:20px;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 10px 25px rgba(0,0,0,.3);
+}
